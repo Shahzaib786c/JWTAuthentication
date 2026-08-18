@@ -9,7 +9,7 @@ const app = express();
 connectDB();
 
 app.use(express.json());
-app.use("/api/register", router)
+app.use("/api/auth", router)
 
 
 const PORT = process.env.PORT || 5000;
